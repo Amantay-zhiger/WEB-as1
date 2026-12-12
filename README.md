@@ -14,15 +14,15 @@ Its main purpose is to introduce server-side programming fundamentals—specific
 ## 3. Project Structure
 
 BMI-calculator:
-
 Server.js - The main Express server file: starts the server on port 3000, reads form data, validates numbers, calculates BMI, and inserts the result into the HTML page.
 
 package.json and package-lock.json — Project configuration files and the list of installed packages (mainly express).
 
-node_modules - Folder with libraries installed by npm
+node_modules - Folder with libraries installed by npm.
 Views:
-   index.html - The page with weight and height form,styles,and basic input check in the browser
-   README.md - project report in the repository: name and group, steps taken, labeled screenshots, and a brief summary
+index.html - The page with weight and height form,styles,and basic input check in the browser
+
+README.md - project report in the repository: name and group, steps taken, labeled screenshots, and a brief summary
 
 
 
@@ -99,5 +99,3 @@ We have 3 types of weight
 During this assignment, I developed a BMI Calculator using Node.js and Express.js. I learned how to create an Express server, configure middleware, handle HTTP GET and POST requests, process user input, validate data, and perform calculations on the server side.
 
 This project helped me understand the fundamentals of server-side programming and how a web application communicates with a server.
-
-**Project Status:** Completed.
